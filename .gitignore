@@ -1,8 +1,3 @@
-# Исключить файлы VScode
-.idea/
-.vscode/
-.vs/
-
 # Исключить временные файлы vim
 *~
 *.swp
@@ -51,3 +46,57 @@ override.tf.json
 .terraformrc
 terraform.rc
 .terraform.d/
+
+
+# --- Секреты, пароли и локальные конфиги (главная защита) ---
+.env
+.env.*
+*.env
+*secret*
+*password*
+*credential*
+*.pfx
+*.p12
+*.pem
+*.key
+*.cer
+*.crt
+config.local.json
+config.local.psd1
+settings.local.json
+
+# --- Логи и результаты работы скриптов ---
+*.log
+*.transcript
+logs/
+output/
+reports/
+temp/
+tmp/
+*.csv
+*.xlsx
+*.xml
+
+# --- Системные файлы macOS и Windows ---
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+Desktop.ini
+
+# --- Локальные настройки редакторов ---
+# Уберите строку ниже, если хотите синхронизировать настройки проекта в команде
+.idea/
+.vscode/
+.vs/
+.vscode/*
+!.vscode/extensions.json
+*.code-workspace
+
+# --- Артефакты сборки и модулей PowerShell ---
+bin/
+obj/
+out/
+TestResults/
+*.nupkg

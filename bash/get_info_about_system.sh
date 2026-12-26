@@ -107,13 +107,13 @@ get_active_users() {
 
 
 # Объявление длинных ключей
-OPTIONS=$(getopt -o "h" -l "host,user,help" -- "$@")  
+#OPTIONS=$(getopt -o "h" -l "host,user,help" -- "$@")  
 
 # Парсинг аргументов
-eval set -- "$OPTIONS"
+#eval set -- "$OPTIONS"
 
 # Обработка аргументов
-while true; do
+while [[ $# -gt 0 ]]; do
   case "$1" in
     -h|--help)
       printf "Показать справку\n"
